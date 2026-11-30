@@ -1,0 +1,17 @@
+# Sensitive source material - never publish
+/Brochure/
+/Certificates/
+/Images/
+/My photos/
+*.pdf
+
+# Editor files
+.vscode/
+
+# Generated logo variants not used by the website
+assets/images/nexvista-logo.jpg
+assets/images/nexvista-logo-alt.jpg
+assets/images/nexvista-logo-dark.jpg
+assets/images/nexvista-logo-crop.jpg
+assets/images/nexvista-wordmark.png
+assets/images/ketki-stage.jpg
