@@ -221,7 +221,7 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
 .hero-dot.is-active { background: var(--white); }
 
 /* Quick actions */
-.quick-actions { position: relative; margin-top: 0; padding: 56px 0 0; background: var(--bg); }
+.quick-actions { position: relative; margin-top: 0; padding: 64px 0; background: var(--bg); }
 .quick-actions-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .quick-action {
   background: var(--surface); padding: 32px 32px 28px; box-shadow: var(--shadow-lg);
@@ -452,7 +452,7 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
   .hero-arrow { width: 44px; height: 44px; }
 
   /* Quick actions: stacked, no overlap */
-  .quick-actions { margin-top: 0; padding: 24px 0 0; background: var(--bg); }
+  .quick-actions { margin-top: 0; padding: 32px 0; background: var(--bg); }
   .quick-actions-grid { grid-template-columns: 1fr; gap: 12px; }
   .quick-action { padding: 24px; display: flex; align-items: center; gap: 16px; box-shadow: var(--shadow); }
   .quick-action-icon { margin-bottom: 0; font-size: 0.75rem; min-width: 32px; }
