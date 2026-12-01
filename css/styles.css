@@ -58,7 +58,7 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
 
 .section-title,
 .intro h2, .story h2, .testimonials h2, .contact-band h2, #updates-title, #impact-title {
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: adam, sans-serif;
   font-weight: 600; line-height: 0.96; letter-spacing: -0.02em;
 }
 .section-title { font-size: clamp(2.5rem, 5.5vw, 4.5rem); margin-bottom: 52px; }
@@ -99,10 +99,17 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
 .header-bar {
   min-height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: 20px;
 }
-.brand img {
+.brand {
+  display: inline-flex; align-items: center; gap: 2px; text-decoration: none;
+}
+.brand-logo {
   width: 152px; height: auto; filter: brightness(0) invert(1); transition: filter 0.3s ease;
 }
-.site-header.scrolled .brand img, .menu-open .brand img { filter: none; }
+.brand-signature {
+  width: 150px; height: auto; margin-left: -10px; filter: brightness(0) invert(1); transition: filter 0.3s ease;
+}
+.site-header.scrolled .brand-logo, .menu-open .brand-logo { filter: none; }
+.site-header.scrolled .brand-signature, .menu-open .brand-signature { filter: none; }
 
 .menu-toggle, .menu-close {
   display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 4px;
@@ -134,7 +141,7 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
 .nav-groups { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 32px; }
 .nav-link, .nav-group-toggle {
   display: inline-flex; align-items: center; padding: 0; border: 0; background: transparent;
-  font-family: "Cormorant Garamond", Georgia, serif; font-size: 2rem; font-weight: 600; line-height: 1;
+  font-family: adam, sans-serif; font-size: 2rem; font-weight: 600; line-height: 1;
   cursor: pointer; color: var(--ink);
 }
 .nav-link:hover, .nav-group-toggle:hover, .nav-submenu a:hover { color: var(--teal); }
@@ -171,11 +178,11 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
   position: relative; z-index: 2; padding: 72px 0 120px; max-width: 800px;
 }
 .hero h1, .hero h2 {
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: adam, sans-serif;
   font-size: clamp(3rem, 7.5vw, 6.2rem); line-height: 0.93; font-weight: 600;
   letter-spacing: -0.03em; max-width: 11ch; margin-bottom: 28px;
 }
-.hero-lead { max-width: 580px; font-size: 1.05rem; color: rgba(255,255,255,0.88); margin-bottom: 24px; line-height: 1.7; }
+.hero-lead { max-width: 580px; font-size: 1.02rem; color: rgba(255,255,255,0.9); margin-bottom: 24px; line-height: 1.8; font-family: "Roboto Slab", Georgia, serif; }
 .hero-meta {
   display: inline-flex; align-items: center; gap: 12px; font-size: 0.76rem;
   font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
@@ -211,21 +218,21 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
   color: var(--teal); margin-bottom: 16px; font-family: "Manrope", sans-serif;
 }
 .quick-action span:not(.quick-action-icon) {
-  display: block; font-family: "Cormorant Garamond", Georgia, serif;
+  display: block; font-family: adam, sans-serif;
   font-size: 1.9rem; line-height: 1.1; margin-bottom: 8px;
 }
 .quick-action small {
-  font-size: 0.85rem; color: var(--muted); line-height: 1.5; font-weight: 500;
+  font-size: 0.88rem; color: #4a5258; line-height: 1.65; font-weight: 400; font-family: "Roboto Slab", Georgia, serif;
 }
 
 /* Intro */
 .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
 .intro h2 { font-size: clamp(2.6rem, 4.8vw, 4.4rem); max-width: 12ch; }
-.intro-lead { font-size: 1.1rem; color: var(--ink); font-weight: 500; line-height: 1.7; margin-bottom: 16px; max-width: 60ch; }
-.intro p { color: var(--muted); margin-bottom: 20px; max-width: 60ch; }
+.intro-lead { font-size: 1.08rem; color: #2a2f33; font-weight: 400; line-height: 1.8; margin-bottom: 18px; max-width: 60ch; font-family: "Roboto Slab", Georgia, serif; }
+.intro p { color: #4a5258; margin-bottom: 20px; max-width: 60ch; font-family: "Roboto Slab", Georgia, serif; line-height: 1.8; font-size: 1rem; }
 .intro-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 32px 0 32px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .intro-point strong { display: block; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.05em; color: var(--ink); margin-bottom: 4px; }
-.intro-point span { font-size: 0.84rem; color: var(--muted); line-height: 1.4; }
+.intro-point span { font-size: 0.88rem; color: #4a5258; line-height: 1.65; font-family: "Roboto Slab", Georgia, serif; }
 
 /* Updates */
 .section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 40px; }
@@ -252,10 +259,10 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
   color: var(--gold); margin-bottom: 16px;
 }
 .post-card h3, .impact-card h3, .audience-card h3 {
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: adam, sans-serif;
   font-size: 2rem; line-height: 1.1; margin-bottom: 14px;
 }
-.post-card p, .impact-card p, .audience-card p, .story p, .muted { color: var(--muted); }
+.post-card p, .impact-card p, .audience-card p, .story p, .muted { color: #4a5258; font-family: "Roboto Slab", Georgia, serif; line-height: 1.75; font-size: 0.98rem; }
 .post-card .text-link { margin-top: auto; padding-top: 24px; }
 
 /* Story */
@@ -264,7 +271,7 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
 .story h2 { font-size: clamp(2.6rem, 4.8vw, 4.4rem); margin-bottom: 28px; max-width: 12ch; }
 .story p { margin-bottom: 20px; max-width: 58ch; }
 .story-quote {
-  font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.6rem; line-height: 1.4;
+  font-family: "Roboto Slab", Georgia, serif; font-size: 1.4rem; line-height: 1.6;
   color: var(--teal-deep); border-left: 3px solid var(--gold); padding-left: 24px; margin-bottom: 28px !important;
 }
 .story-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
@@ -283,7 +290,7 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
 .section-dark .eyebrow { color: var(--teal-deep); }
 .impact-card { background: var(--bg-soft); border-color: var(--line); min-height: 230px; box-shadow: none; }
 .impact-card h3 { margin-bottom: 12px; }
-.impact-card p { color: var(--muted); }
+.impact-card p { color: #4a5258; }
 
 /* Trust */
 .logo-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
@@ -308,17 +315,17 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
 }
 .testimonial.is-active { opacity: 1; visibility: visible; pointer-events: auto; }
 .testimonial blockquote {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(1.6rem, 2.8vw, 2.4rem); line-height: 1.35; color: var(--ink); margin-bottom: 32px;
+  font-family: "Roboto Slab", Georgia, serif;
+  font-size: clamp(1.25rem, 2.2vw, 1.8rem); line-height: 1.7; color: #2a2f33; margin-bottom: 32px; font-weight: 400;
 }
 .testimonial figcaption strong { display: block; font-size: 0.92rem; font-weight: 800; margin-bottom: 4px; }
-.testimonial figcaption span { color: var(--muted); font-size: 0.88rem; }
+.testimonial figcaption span { color: #4a5258; font-size: 0.9rem; font-family: "Roboto Slab", Georgia, serif; line-height: 1.6; }
 
 /* Contact */
 .contact-band { padding: 72px 0; background: var(--teal-deep); color: var(--white); }
 .contact-band-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
 .contact-band h2 { font-size: clamp(2.4rem, 4.5vw, 4rem); margin-bottom: 16px; }
-.contact-band p { color: rgba(255,255,255,0.84); max-width: 56ch; }
+.contact-band p { color: rgba(255,255,255,0.88); max-width: 56ch; font-family: "Roboto Slab", Georgia, serif; line-height: 1.8; font-size: 1rem; }
 .contact-band-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px; }
 .contact-pill {
   display: inline-flex; align-items: center; min-height: 50px; padding: 0 22px;
@@ -332,16 +339,17 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
 .site-footer { padding: 72px 0 0; background: #14181b; color: rgba(255,255,255,0.84); }
 .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 48px; padding-bottom: 56px; }
 .footer-brand img { width: 200px; margin-bottom: 24px; }
-.footer-brand p { max-width: 32ch; color: rgba(255,255,255,0.62); margin-bottom: 28px; font-size: 0.95rem; }
+.footer-brand p { max-width: 32ch; color: rgba(255,255,255,0.7); margin-bottom: 28px; font-size: 0.95rem; font-family: "Roboto Slab", Georgia, serif; line-height: 1.75; }
 .site-footer h3 {
   font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase;
   color: rgba(255,255,255,0.5); margin-bottom: 20px;
 }
 .footer-list, .footer-stats { display: grid; gap: 12px; }
 .footer-list a:hover { color: var(--white); }
-.footer-list li, .footer-stats span { font-size: 0.92rem; }
+.footer-list li { font-size: 0.92rem; font-family: "Roboto Slab", Georgia, serif; line-height: 1.7; color: rgba(255,255,255,0.78); }
+.footer-stats span { font-size: 0.84rem; }
 .footer-stats strong {
-  display: block; font-family: "Cormorant Garamond", Georgia, serif;
+  display: block; font-family: adam, sans-serif;
   font-size: 2rem; line-height: 1; color: var(--white);
 }
 .footer-stats span { color: rgba(255,255,255,0.58); font-size: 0.84rem; }
@@ -380,7 +388,9 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
   :root { --header-h: 72px; }
   .container { width: min(1200px, calc(100% - 32px)); }
   .section { padding: 72px 0; }
-  .brand img { width: 124px; }
+  .brand-logo { width: 124px; }
+  .brand-signature { width: 118px; margin-left: -8px; }
+  .brand { gap: 2px; }
   .menu-toggle-label { display: none; }
 
   /* Mobile nav: full-screen panel */
@@ -462,6 +472,9 @@ button { color: inherit; font: inherit; background: none; border: none; cursor: 
 }
 
 @media (max-width: 480px) {
+  .brand-logo { width: 110px; }
+  .brand-signature { width: 100px; margin-left: -6px; }
+  .brand { gap: 2px; }
   .footer-grid { grid-template-columns: 1fr; gap: 32px; }
   .logo-strip { grid-template-columns: 1fr 1fr; }
   .hero-dot { width: 28px; }
